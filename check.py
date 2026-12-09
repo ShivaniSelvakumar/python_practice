@@ -9,14 +9,14 @@ while True:
     print("My guess is:", term)
     choice = input("Too high (H), Too low (L), Correct (C): ")
 
-    if choice == 'H':
+    if choice.upper() == 'H':
         high = term-1
         
 
-    elif choice == 'L':
+    elif choice.upper() == 'L':
         low = term+1
         
 
-    elif choice == 'C':
+    elif choice.upper() == 'C':
         print("I guessed it!")
         break

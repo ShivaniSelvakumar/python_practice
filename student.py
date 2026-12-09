@@ -46,5 +46,6 @@ class Student:
 
     
 class ScholarshipStudent(Student):
+    
 
     
